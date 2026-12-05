@@ -31,7 +31,25 @@ Round 1 static frontend mockup. All data is fictional mock data. No backend or A
 cd web && npm install && npm run dev
 ```
 
-The app is a Next.js (App Router) + TypeScript + Tailwind CSS static export (`output: "export"`).
+The app is a Next.js (App Router) + TypeScript + Tailwind CSS static export (`output: "export"`). `npm run build` writes plain static files to `web/out/`. There are no API routes, server actions, database or AI calls. All data comes from `web/src/mock/`.
+
+### Mockup screens
+
+The UI is Bangla-first with an English toggle in the header.
+
+| Route | Screen |
+|---|---|
+| `/` | Landing: product, the three modes (Lender Check, Family Share, Buyer Check) |
+| `/cases` | Lender Check case dashboard with the three demo folders |
+| `/cases/[id]/upload` | Document upload (drag-and-drop and camera are visual only) |
+| `/cases/[id]/documents` | Recognised documents with extracted fields |
+| `/cases/[id]/chain` | Ownership chain graph; click a node to see its source document |
+| `/cases/[id]/shares` | Inheritance (Faraiz) share table |
+| `/cases/[id]/report` | Land Health Report with flags, source snippets and recommendation |
+| `/cases/3/pledge` | "Previously pledged" alert seen by a second bank |
+| `/family` | Family Share preview for daughters and widows |
+
+Demo cases: **1** clean plot · **2** the sister's share (Abdul Karim, 60 decimals, dag 412, Mouza Shimultoli; Jamal sells 40 decimals against a 21-decimal share) · **3** double pledge. All names, plots and documents are fictional. The document thumbnails are simple illustrations drawn in code, not real or AI-generated documents.
 
 ## Planned architecture (build phase)
 
