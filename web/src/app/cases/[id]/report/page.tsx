@@ -2,7 +2,7 @@ import { Download, FileText, ShieldAlert } from "lucide-react";
 import { Badge, ButtonLink, Eyebrow, NextStep, toneBg, toneText, toneWash } from "@/components/ui";
 import { N, T } from "@/lib/i18n";
 import { caseParams, getCase } from "@/mock/cases";
-import { docTypeLabel, toneLabel } from "@/mock/labels";
+import { toneLabel } from "@/mock/labels";
 import type { Tone } from "@/mock/types";
 
 export const dynamicParams = false;
@@ -86,9 +86,7 @@ export default async function ReportPage({ params }: PageProps<"/cases/[id]/repo
                         {doc ? <FileText className="h-3.5 w-3.5" strokeWidth={1.6} /> : <ShieldAlert className="h-3.5 w-3.5" strokeWidth={1.6} />}
                         <T bn="উৎস" en="Source" />:{" "}
                         {doc ? (
-                          <>
-                            <T {...docTypeLabel[doc.type]} /> · <T {...doc.ref} />
-                          </>
+                          <T {...doc.ref} />
                         ) : (
                           fd.source && <T {...fd.source} />
                         )}

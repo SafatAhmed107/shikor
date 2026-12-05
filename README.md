@@ -25,7 +25,7 @@ Round 1 static frontend mockup. All data is fictional mock data. No backend or A
 
 ## Live demo and running locally
 
-- Live demo: _Vercel URL to be added_
+- **Live demo:** https://shikor-theta.vercel.app
 
 ```bash
 cd web && npm install && npm run dev

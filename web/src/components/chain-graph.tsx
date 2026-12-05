@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { FileText, Landmark, ShieldAlert, Stamp, User } from "lucide-react";
 import { T, useT } from "@/lib/i18n";
-import { docTypeLabel } from "@/mock/labels";
 import type { Case, ChainNode, ChainNodeKind, Tone } from "@/mock/types";
 import { DocThumb } from "./doc-thumb";
 import { Badge, Eyebrow } from "./ui";
@@ -167,7 +166,7 @@ export function ChainGraph({ c }: { c: Case }) {
             <Eyebrow>
               {doc ? (
                 <>
-                  <T bn="উৎস" en="Source" /> · <T {...docTypeLabel[doc.type]} /> · <T {...doc.ref} />
+                  <T bn="উৎস" en="Source" /> · <T {...doc.ref} />
                 </>
               ) : (
                 <T bn="উৎস" en="Source" />
